@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "tccbus",
+  "version": "${version}",
+  "name": "ТЦК Бусик",
+  "description": "При убийстве любого моба приезжает бусик ТЦК и пакует. Клиентский визуальный мем-мод.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.tccbus.TccBusMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "fabric-api": "*",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}
